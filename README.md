@@ -10,7 +10,7 @@ A simple web app to track stock prices in real-time. Users can search by ticker 
 ## Tech Stack
 - Python (Django/Flask)
 - HTML, CSS, Bootstrap
-- APIs (Yahoo Finance / Alpha Vantage)
+- APIs (Yahoo Finance )
 
 ## Setup & Usage
 1. Clone the repository:
